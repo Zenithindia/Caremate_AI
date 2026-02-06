@@ -1,0 +1,12 @@
+Flask
+Flask-SocketIO
+vosk
+sounddevice
+pyttsx3
+google-generativeai
+soundfile
+eventlet
+firebase-admin>=6.2.0
+gunicorn
+python-dotenv
+

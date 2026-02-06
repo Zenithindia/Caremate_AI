@@ -1,0 +1,21 @@
+/* DARK MODE */
+body.dark-mode {
+  background: #0f172a;
+  color: white;
+}
+
+/* LIGHT MODE */
+body {
+  background: #f1f5f9;
+  color: black;
+}
+
+/* ELDER MODE */
+body.elder-mode {
+  font-size: 20px;
+}
+
+body.elder-mode button {
+  font-size: 18px;
+  padding: 14px;
+}
